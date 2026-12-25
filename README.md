@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm BreezeHaney 💡
 
-<!--
-**BreezeHaney/BreezeHaney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer who is never far from martial arts
 
-Here are some ideas to get you started:
+Frontend developer | Java & Kotlin. Currently building side projects. Conversational Serbian.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently:** Exploring CLI design; Learning Perl and Rust; Building a notes app.
+
+**Daily drivers:** Julia, Lua, Python, Python & Django, Rust & Linux, Bash
+
+**Who am I:** ML engineer · Dart.
+
+**Fun fact:** I own more keyboards than desks.
+
+Feel free to reach out if something here resonates.
